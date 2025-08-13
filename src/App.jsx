@@ -1,6 +1,7 @@
 import Switch from "./components/Switch"
 import Date from "./components/Date"
 import Pointer from "./components/Pointer"
+import KeyPress from "./components/KeyPress"
 
 function App() {
 
@@ -9,6 +10,7 @@ function App() {
      <Switch/>
      <Date/>
      <Pointer/>
+     <KeyPress/>
     </>
   )
 }
